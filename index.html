@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العزي للتجارة - أدوات زراعية وبناء</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffffff;
+            overflow-x: hidden;
+            width: 100%;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            height: 100%;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(-60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-25px);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.08);
+            }
+        }
+
+        @keyframes shine {
+            0% {
+                background-position: -200% center;
+            }
+            100% {
+                background-position: 200% center;
+            }
+        }
+
+        @keyframes rotateGlow {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        header {
+            background: linear-gradient(135deg, #297271 0%, #1a4a4a 50%, #8cc13f 100%);
+            background-size: 200% 200%;
+            animation: gradient 10s ease infinite;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+            backdrop-filter: blur(10px);
+            width: 100%;
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 30px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 3px 3px 8px rgba(0,0,0,0.3);
+            animation: slideInRight 1s ease-out;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        .logo::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 60%;
+            height: 3px;
+            background: linear-gradient(90deg, #8cc13f, transparent);
+            border-radius: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 17px;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-links a:before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            width: 0;
+            height: 3px;
+            background: #8cc13f;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .nav-links a:hover:before {
+            width: 100%;
+            right: 0;
+        }
+
+        .nav-links a:hover {
+            color: #8cc13f;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #297271 0%, #1a4a4a 50%, #8cc13f 100%);
+            background-size: 200% 200%;
+            animation: gradient 15s ease infinite;
+            min-height: 85%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 30px;
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(140, 193, 63, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -150px;
+            right: -150px;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -200px;
+            left: -200px;
+            animation: float 12s ease-in-out infinite reverse;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 25px;
+            text-shadow: 4px 4px 12px rgba(0,0,0,0.4);
+            animation: fadeInUp 1s ease-out 0.2s both;
+            line-height: 1.3;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 24px;
+            color: rgba(255,255,255,0.95);
+            margin-bottom: 50px;
+            line-height: 1.7;
+            animation: fadeInUp 1s ease-out 0.4s both;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #8cc13f 0%, #6fa82f 100%);
+            color: #ffffff;
+            padding: 20px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 22px;
+            transition: all 0.4s ease;
+            box-shadow: 0 15px 40px rgba(140, 193, 63, 0.4);
+            animation: fadeInUp 1s ease-out 0.6s both;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: right 0.6s ease;
+        }
+
+        .cta-button:hover::before {
+            right: 100%;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(140, 193, 63, 0.6);
+        }
+
+        .services {
+            padding: 120px 30px;
+            background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+            width: 100%;
+            position: relative;
+        }
+
+        .services::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="1" fill="%238cc13f" opacity="0.1"/></svg>');
+            opacity: 0.3;
+            pointer-events: none;
+        }
+
+        .services-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 48px;
+            font-weight: 900;
+            color: #297271;
+            margin-bottom: 70px;
+            position: relative;
+            animation: fadeInUp 1s ease-out;
+            letter-spacing: -1px;
+        }
+
+        .section-title::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 5px;
+            background: linear-gradient(90deg, #297271, #8cc13f);
+            border-radius: 3px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, #8cc13f, #297271);
+            border-radius: 2px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            padding: 45px 35px;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: center;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #8cc13f 0%, #297271 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 0;
+        }
+
+        .service-card:hover::before {
+            opacity: 0.05;
+        }
+
+        .service-card:hover {
+            transform: translateY(-20px) scale(1.03);
+            box-shadow: 0 25px 60px rgba(140, 193, 63, 0.3);
+            border-color: #8cc13f;
+        }
+
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            margin: 0 auto 25px;
+            animation: pulse 3s ease-in-out infinite;
+            position: relative;
+            z-index: 1;
+            filter: drop-shadow(0 5px 15px rgba(41, 114, 113, 0.3));
+        }
+
+        .service-card:hover .service-icon {
+            animation: pulse 1s ease-in-out infinite;
+        }
+
+        .service-card h3 {
+            font-size: 22px;
+            font-weight: 800;
+            color: #297271;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+            transition: color 0.3s ease;
+        }
+
+        .service-card:hover h3 {
+            color: #8cc13f;
+        }
+
+        .about {
+            padding: 120px 30px;
+            background: linear-gradient(135deg, #297271 0%, #1a4a4a 50%, #8cc13f 100%);
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -200px;
+            left: -200px;
+            animation: rotateGlow 20s linear infinite;
+        }
+
+        .about-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-content h2 {
+            font-size: 48px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+            letter-spacing: -1px;
+        }
+
+        .about-content p {
+            font-size: 22px;
+            color: rgba(255,255,255,0.95);
+            line-height: 1.9;
+            margin-bottom: 50px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 35px 25px;
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.4s ease;
+        }
+
+        .feature-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-10px);
+            border-color: #8cc13f;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+        }
+
+        .feature-item h3 {
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .contact {
+            padding: 120px 30px;
+            background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+            text-align: center;
+            width: 100%;
+        }
+
+        .contact-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contact h2 {
+            font-size: 48px;
+            font-weight: 900;
+            color: #297271;
+            margin-bottom: 50px;
+            letter-spacing: -1px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 40px 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+            min-width: 280px;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(140, 193, 63, 0.3);
+            border-color: #8cc13f;
+        }
+
+        .contact-item-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+        }
+
+        .contact-item h3 {
+            color: #297271;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .contact-item p {
+            color: #333333;
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: #ffffff;
+            padding: 50px 30px;
+            text-align: center;
+            width: 100%;
+            box-shadow: 0 -5px 30px rgba(0,0,0,0.2);
+        }
+
+        .footer-content p {
+            margin: 15px 0;
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .footer-designer {
+            color: #8cc13f;
+            font-weight: 800;
+            margin-top: 25px;
+            font-size: 18px;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.5);
+            cursor: pointer;
+            z-index: 999;
+            transition: all 0.4s ease;
+            animation: pulse 2s ease-in-out infinite;
+            text-decoration: none;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.15);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.7);
+        }
+
+        .whatsapp-icon {
+            width: 38px;
+            height: 38px;
+            fill: #ffffff;
+        }
+
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #297271 0%, #8cc13f 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(41, 114, 113, 0.4);
+            cursor: pointer;
+            z-index: 999;
+            transition: all 0.4s ease;
+            opacity: 0;
+            visibility: hidden;
+            border: none;
+        }
+
+        .scroll-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top-btn:hover {
+            transform: scale(1.15) translateY(-5px);
+            box-shadow: 0 12px 40px rgba(41, 114, 113, 0.6);
+        }
+
+        .scroll-top-icon {
+            width: 28px;
+            height: 28px;
+            stroke: #ffffff;
+            stroke-width: 3;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .nav-links {
+                gap: 20px;
+                font-size: 14px;
+            }
+            
+            .section-title {
+                font-size: 36px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-btn {
+                width: 60px;
+                height: 60px;
+                bottom: 20px;
+                left: 20px;
+            }
+
+            .scroll-top-btn {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .cta-button {
+                padding: 16px 40px;
+                font-size: 18px;
+            }
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body>
+  <header>
+   <nav>
+    <div class="logo" id="logo">
+     العزي للتجارة
+    </div>
+    <ul class="nav-links">
+     <li><a href="#home">الرئيسية</a></li>
+     <li><a href="#services">الخدمات</a></li>
+     <li><a href="#about">من نحن</a></li>
+     <li><a href="#contact">اتصل بنا</a></li>
+    </ul>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="home">
+    <div class="hero-content">
+     <h1 id="hero-title">شريكك الموثوق في الأدوات الزراعية والبناء</h1>
+     <p id="hero-subtitle">نوفر أفضل المعدات والأدوات بأعلى جودة وأفضل الأسعار</p><button class="cta-button" id="cta-button">اطلب الآن</button>
+    </div>
+   </section>
+   <section class="services" id="services">
+    <div class="services-container">
+     <h2 class="section-title" id="services-title">خدماتنا المتميزة</h2>
+     <div class="services-grid">
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <path d="M50 15 L55 40 L80 40 L60 55 L70 80 L50 65 L30 80 L40 55 L20 40 L45 40 Z" fill="#297271" /> <circle cx="50" cy="50" r="8" fill="#8cc13f" />
+       </svg>
+       <h3 id="service1-title">خدمات زراعية متكاملة</h3>
+      </div>
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <path d="M50 20 L50 55 M30 35 L50 20 L70 35" stroke="#297271" stroke-width="4" fill="none" /> <path d="M20 55 L80 55 M25 60 L25 75 M40 60 L40 75 M50 60 L50 75 M60 60 L60 75 M75 60 L75 75" stroke="#8cc13f" stroke-width="3" /> <circle cx="50" cy="55" r="5" fill="#297271" />
+       </svg>
+       <h3 id="service2-title">أحدث أدوات الري بالتقطير</h3>
+      </div>
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <path d="M20 70 L20 40 Q20 30 30 30 L70 30 Q80 30 80 40 L80 70 Z" fill="#297271" /> <rect x="35" y="45" width="10" height="15" fill="#8cc13f" /> <rect x="55" y="45" width="10" height="15" fill="#8cc13f" /> <path d="M25 70 L75 70" stroke="#8cc13f" stroke-width="3" />
+       </svg>
+       <h3 id="service3-title">بيوت محمية ولوازمها</h3>
+      </div>
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <rect x="30" y="40" width="40" height="8" rx="4" fill="#297271" /> <rect x="35" y="52" width="30" height="8" rx="4" fill="#8cc13f" /> <circle cx="28" cy="44" r="6" fill="#297271" /> <circle cx="72" cy="44" r="6" fill="#297271" /> <path d="M25 60 L75 60 L72 70 L28 70 Z" fill="#297271" />
+       </svg>
+       <h3 id="service4-title">جميع أنواع الأنابيب ولوازمها</h3>
+      </div>
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <path d="M30 65 L30 45 L50 30 L70 45 L70 65 Z" fill="#297271" /> <rect x="42" y="50" width="16" height="15" fill="#8cc13f" /> <path d="M25 65 L75 65" stroke="#297271" stroke-width="4" />
+       </svg>
+       <h3 id="service5-title">طرابيل وبيوت محمية</h3>
+      </div>
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <rect x="25" y="30" width="50" height="45" fill="#297271" rx="3" /> <path d="M35 40 L65 40 M35 50 L65 50 M35 60 L65 60" stroke="#8cc13f" stroke-width="3" /> <circle cx="70" cy="35" r="8" fill="#8cc13f" /> <path d="M70 30 L70 40 M65 35 L75 35" stroke="#297271" stroke-width="2" />
+       </svg>
+       <h3 id="service6-title">مواد بناء وكهرباء</h3>
+      </div>
+      <div class="service-card">
+       <svg class="service-icon" viewbox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="45" fill="#8cc13f" opacity="0.15" /> <rect x="25" y="45" width="50" height="35" rx="5" fill="#297271" /> <circle cx="50" cy="25" r="15" fill="#8cc13f" /> <path d="M50 15 L55 20 L50 25 L45 20 Z M50 20 L50 30 M45 25 L55 25 M42 28 L58 28" stroke="#297271" stroke-width="2" /> <path d="M30 55 L70 55 M35 65 L65 65" stroke="#8cc13f" stroke-width="2" />
+       </svg>
+       <h3 id="service7-title">خزانات وطاقات شمسية</h3>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="about" id="about">
+    <div class="about-container">
+     <div class="about-content">
+      <h2 id="about-title">لماذا العزي للتجارة؟</h2>
+      <p id="about-text">رؤيتنا أن نكون الخيار الأول والأمثل لكل من يبحث عن الجودة والاحترافية في مجال الأدوات الزراعية والري ومواد البناء. نحن نجمع بين الخبرة الطويلة والتقنيات الحديثة لنقدم لعملائنا أفضل الحلول المتكاملة.</p>
+     </div>
+     <div class="features-grid">
+      <div class="feature-item">
+       <svg class="feature-icon" viewbox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="white" opacity="0.2" /> <path d="M32 12 L40 26 L56 28 L44 40 L47 56 L32 48 L17 56 L20 40 L8 28 L24 26 Z" fill="white" />
+       </svg>
+       <h3>جودة مضمونة</h3>
+      </div>
+      <div class="feature-item">
+       <svg class="feature-icon" viewbox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="white" opacity="0.2" /> <path d="M32 16 C22 16 16 22 16 32 C16 42 22 48 32 48 C42 48 48 42 48 32 C48 22 42 16 32 16 Z" stroke="white" stroke-width="3" fill="none" /> <path d="M22 32 L28 38 L42 24" stroke="white" stroke-width="4" fill="none" />
+       </svg>
+       <h3>أسعار منافسة</h3>
+      </div>
+      <div class="feature-item">
+       <svg class="feature-icon" viewbox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="white" opacity="0.2" /> <path d="M32 16 L32 32 L44 38" stroke="white" stroke-width="4" fill="none" /> <circle cx="32" cy="32" r="20" stroke="white" stroke-width="3" fill="none" />
+       </svg>
+       <h3>توصيل سريع</h3>
+      </div>
+      <div class="feature-item">
+       <svg class="feature-icon" viewbox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="white" opacity="0.2" /> <path d="M32 20 C26 20 22 24 22 30 C22 36 26 40 32 40 C38 40 42 36 42 30 C42 24 38 20 32 20 Z M32 28 L32 34 M29 31 L35 31" stroke="white" stroke-width="3" />
+       </svg>
+       <h3>دعم فني متواصل</h3>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="contact" id="contact">
+    <div class="contact-container">
+     <h2 id="contact-title">تواصل معنا</h2>
+     <div class="contact-info">
+      <div class="contact-item">
+       <svg class="contact-item-icon" viewbox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="#8cc13f" opacity="0.2" /> <path d="M32 16 C22 16 16 22 16 32 C16 42 22 48 32 48 C42 48 48 42 48 32 C48 22 42 16 32 16 Z M32 26 C35 26 37 28 37 31 C37 34 35 36 32 36 C29 36 27 34 27 31 C27 28 29 26 32 26 Z M32 44 C26 44 21 40 20 35 C20 32 26 30 32 30 C38 30 44 32 44 35 C43 40 38 44 32 44 Z" fill="#297271" />
+       </svg>
+       <h3>الموقع</h3>
+       <p>المملكة العربية السعودية</p>
+      </div>
+      <div class="contact-item">
+       <svg class="contact-item-icon" viewbox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="#8cc13f" opacity="0.2" /> <path d="M18 22 L46 22 L46 42 L18 42 Z" stroke="#297271" stroke-width="3" fill="none" /> <path d="M18 22 L32 34 L46 22" stroke="#297271" stroke-width="3" fill="none" />
+       </svg>
+       <h3>البريد الإلكتروني</h3>
+       <p>info@alazitrade.com</p>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="footer-content">
+    <p id="footer-copyright">جميع الحقوق محفوظة © 2024 العزي للتجارة</p>
+    <p class="footer-designer" id="footer-designer">صمم الموقع بواسطة YWD</p>
+   </div>
+  </footer><a href="#" class="whatsapp-btn" id="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+   <svg class="whatsapp-icon" viewbox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+   </svg></a> <button class="scroll-top-btn" id="scroll-top-btn">
+   <svg class="scroll-top-icon" viewbox="0 0 24 24" fill="none"><path d="M12 19 L12 5 M5 12 L12 5 L19 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+   </svg></button>
+  <script>
+        const defaultConfig = {
+            primary_color: '#8cc13f',
+            secondary_color: '#297271',
+            text_color: '#333333',
+            background_color: '#ffffff',
+            button_color: '#8cc13f',
+            font_family: 'Segoe UI',
+            font_size: 16,
+            company_name: 'العزي للتجارة',
+            hero_title: 'شريكك الموثوق في الأدوات الزراعية والبناء',
+            hero_subtitle: 'نوفر أفضل المعدات والأدوات بأعلى جودة وأفضل الأسعار',
+            cta_button: 'اطلب الآن',
+            services_title: 'خدماتنا المتميزة',
+            service1_title: 'خدمات زراعية متكاملة',
+            service2_title: 'أحدث أدوات الري بالتقطير',
+            service3_title: 'بيوت محمية ولوازمها',
+            service4_title: 'جميع أنواع الأنابيب ولوازمها',
+            service5_title: 'طرابيل وبيوت محمية',
+            service6_title: 'مواد بناء وكهرباء',
+            service7_title: 'خزانات وطاقات شمسية',
+            about_title: 'لماذا العزي للتجارة؟',
+            about_text: 'رؤيتنا أن نكون الخيار الأول والأمثل لكل من يبحث عن الجودة والاحترافية في مجال الأدوات الزراعية والري ومواد البناء. نحن نجمع بين الخبرة الطويلة والتقنيات الحديثة لنقدم لعملائنا أفضل الحلول المتكاملة.',
+            contact_title: 'تواصل معنا',
+            whatsapp_number: '967776320018',
+            footer_copyright: 'جميع الحقوق محفوظة © 2024 العزي للتجارة',
+            footer_designer: 'صمم الموقع بواسطة YWD'
+        };
+
+        async function onConfigChange(config) {
+            const fontFamily = config.font_family || defaultConfig.font_family;
+            const baseFontSize = config.font_size || defaultConfig.font_size;
+            const fontStack = `${fontFamily}, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif`;
+            
+            document.body.style.fontFamily = fontStack;
+            
+            const primaryColor = config.primary_color || defaultConfig.primary_color;
+            const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+            const textColor = config.text_color || defaultConfig.text_color;
+            const backgroundColor = config.background_color || defaultConfig.background_color;
+            const buttonColor = config.button_color || defaultConfig.button_color;
+            
+            document.querySelectorAll('header, .hero, .about').forEach(el => {
+                el.style.backgroundImage = `linear-gradient(135deg, ${secondaryColor} 0%, #1a4a4a 50%, ${primaryColor} 100%)`;
+            });
+            
+            document.body.style.background = backgroundColor;
+            
+            document.querySelectorAll('.section-title').forEach(el => {
+                el.style.color = secondaryColor;
+                el.style.fontSize = `${baseFontSize * 3}px`;
+            });
+            
+            document.querySelectorAll('.service-card h3').forEach(el => {
+                el.style.color = secondaryColor;
+                el.style.fontSize = `${baseFontSize * 1.375}px`;
+            });
+            
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.borderColor = primaryColor;
+                    this.querySelector('h3').style.color = primaryColor;
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.borderColor = 'transparent';
+                    this.querySelector('h3').style.color = secondaryColor;
+                });
+            });
+            
+            document.querySelector('.cta-button').style.backgroundImage = `linear-gradient(135deg, ${buttonColor} 0%, ${buttonColor} 100%)`;
+            document.querySelector('.scroll-top-btn').style.backgroundImage = `linear-gradient(135deg, ${secondaryColor} 0%, ${primaryColor} 100%)`;
+            
+            document.getElementById('logo').textContent = config.company_name || defaultConfig.company_name;
+            document.getElementById('hero-title').textContent = config.hero_title || defaultConfig.hero_title;
+            document.getElementById('hero-title').style.fontSize = `${baseFontSize * 3.5}px`;
+            document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+            document.getElementById('hero-subtitle').style.fontSize = `${baseFontSize * 1.5}px`;
+            document.getElementById('cta-button').textContent = config.cta_button || defaultConfig.cta_button;
+            document.getElementById('cta-button').style.fontSize = `${baseFontSize * 1.375}px`;
+            document.getElementById('services-title').textContent = config.services_title || defaultConfig.services_title;
+            document.getElementById('service1-title').textContent = config.service1_title || defaultConfig.service1_title;
+            document.getElementById('service2-title').textContent = config.service2_title || defaultConfig.service2_title;
+            document.getElementById('service3-title').textContent = config.service3_title || defaultConfig.service3_title;
+            document.getElementById('service4-title').textContent = config.service4_title || defaultConfig.service4_title;
+            document.getElementById('service5-title').textContent = config.service5_title || defaultConfig.service5_title;
+            document.getElementById('service6-title').textContent = config.service6_title || defaultConfig.service6_title;
+            document.getElementById('service7-title').textContent = config.service7_title || defaultConfig.service7_title;
+            document.getElementById('about-title').textContent = config.about_title || defaultConfig.about_title;
+            document.getElementById('about-title').style.fontSize = `${baseFontSize * 3}px`;
+            document.getElementById('about-text').textContent = config.about_text || defaultConfig.about_text;
+            document.getElementById('about-text').style.fontSize = `${baseFontSize * 1.375}px`;
+            document.getElementById('contact-title').textContent = config.contact_title || defaultConfig.contact_title;
+            document.getElementById('contact-title').style.fontSize = `${baseFontSize * 3}px`;
+            
+            const whatsappNumber = config.whatsapp_number || defaultConfig.whatsapp_number;
+            document.getElementById('whatsapp-btn').href = `https://wa.me/${whatsappNumber}`;
+            
+            document.getElementById('footer-copyright').textContent = config.footer_copyright || defaultConfig.footer_copyright;
+            document.getElementById('footer-designer').textContent = config.footer_designer || defaultConfig.footer_designer;
+            document.querySelector('.footer-designer').style.color = primaryColor;
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [
+                    {
+                        get: () => config.primary_color || defaultConfig.primary_color,
+                        set: (value) => {
+                            config.primary_color = value;
+                            window.elementSdk.setConfig({ primary_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.secondary_color || defaultConfig.secondary_color,
+                        set: (value) => {
+                            config.secondary_color = value;
+                            window.elementSdk.setConfig({ secondary_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.text_color || defaultConfig.text_color,
+                        set: (value) => {
+                            config.text_color = value;
+                            window.elementSdk.setConfig({ text_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.background_color || defaultConfig.background_color,
+                        set: (value) => {
+                            config.background_color = value;
+                            window.elementSdk.setConfig({ background_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.button_color || defaultConfig.button_color,
+                        set: (value) => {
+                            config.button_color = value;
+                            window.elementSdk.setConfig({ button_color: value });
+                        }
+                    }
+                ],
+                borderables: [],
+                fontEditable: {
+                    get: () => config.font_family || defaultConfig.font_family,
+                    set: (value) => {
+                        config.font_family = value;
+                        window.elementSdk.setConfig({ font_family: value });
+                    }
+                },
+                fontSizeable: {
+                    get: () => config.font_size || defaultConfig.font_size,
+                    set: (value) => {
+                        config.font_size = value;
+                        window.elementSdk.setConfig({ font_size: value });
+                    }
+                }
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ['company_name', config.company_name || defaultConfig.company_name],
+                ['hero_title', config.hero_title || defaultConfig.hero_title],
+                ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+                ['cta_button', config.cta_button || defaultConfig.cta_button],
+                ['services_title', config.services_title || defaultConfig.services_title],
+                ['service1_title', config.service1_title || defaultConfig.service1_title],
+                ['service2_title', config.service2_title || defaultConfig.service2_title],
+                ['service3_title', config.service3_title || defaultConfig.service3_title],
+                ['service4_title', config.service4_title || defaultConfig.service4_title],
+                ['service5_title', config.service5_title || defaultConfig.service5_title],
+                ['service6_title', config.service6_title || defaultConfig.service6_title],
+                ['service7_title', config.service7_title || defaultConfig.service7_title],
+                ['about_title', config.about_title || defaultConfig.about_title],
+                ['about_text', config.about_text || defaultConfig.about_text],
+                ['contact_title', config.contact_title || defaultConfig.contact_title],
+                ['whatsapp_number', config.whatsapp_number || defaultConfig.whatsapp_number],
+                ['footer_copyright', config.footer_copyright || defaultConfig.footer_copyright],
+                ['footer_designer', config.footer_designer || defaultConfig.footer_designer]
+            ]);
+        }
+
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        const scrollTopBtn = document.getElementById('scroll-top-btn');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .contact-item, .feature-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(40px)';
+            el.style.transition = 'all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            observer.observe(el);
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a9ebaf8c2615ee7',t:'MTc2NTA1NTAxMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
